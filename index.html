@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="小马快跑是一款带成语彩蛋的 HTML5 Canvas 跑酷小游戏。">
+    <link rel="icon" href="/favicon.svg">
+    <title>小马快跑 - Pony Run</title>
+</head>
+<body>
+    <main id="gameContainer" aria-label="小马快跑游戏区域">
+        <canvas id="gameCanvas" width="1080" height="600"></canvas>
+
+        <section id="screenOverlay" class="screen screen--visible" aria-live="polite"></section>
+
+        <div id="hud" class="hud" aria-hidden="true">
+            <div>
+                <strong id="hudScore">0 米</strong>
+                <span id="hudCoins">金币 0</span>
+            </div>
+            <button id="pauseButton" class="icon-button" type="button" aria-label="暂停游戏">暂停</button>
+        </div>
+
+        <button id="touchJumpButton" class="touch-jump" type="button" aria-label="跳跃">跳跃</button>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
